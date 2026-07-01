@@ -1,0 +1,19 @@
+{
+  "name": "ICE MASTER Philippines",
+  "short_name": "ICE MASTER",
+  "description": "Order clean tube ice and purified water from ICE MASTER Philippines.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#e9f8ff",
+  "theme_color": "#0666d8",
+  "categories": ["food", "business", "shopping"],
+  "shortcuts": [
+    { "name": "Order Ice", "short_name": "Order", "description": "Place an ICE MASTER order", "url": "./index.html#order" },
+    { "name": "Track Order", "short_name": "Track", "description": "Track saved order requests", "url": "./index.html#track" }
+  ],
+  "icons": [
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ice-master-android-wrapper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Capacitor wrapper plan for ICE MASTER PWA APK/AAB generation.",
+  "scripts": {
+    "init:capacitor": "npm install @capacitor/core @capacitor/cli @capacitor/android && npx cap init 'ICE MASTER' 'ph.icemaster.app' --web-dir ../",
+    "add:android": "npx cap add android",
+    "sync": "npx cap sync android",
+    "open:android": "npx cap open android"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
